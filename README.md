@@ -127,7 +127,10 @@ https://campus-genie-ver1.streamlit.app/
 **Pastel Pixels**
 
 - Khwaish Modi
-- *(Add other team members here)*
+- Paisa Goutham Krishna Reddy 
+- Trisha Mewade
+- Anusri Dixit
+- M.Karishma
 
 ---
 
