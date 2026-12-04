@@ -1,0 +1,66 @@
+[
+    {
+      "id": "S001",
+      "name": "Ananya",
+      "branch": "CSE",
+      "year": 3,
+      "skills": ["Python", "ML"],
+      "availability": "Weekends"
+    },
+    {
+      "id": "S002",
+      "name": "Rahul",
+      "branch": "IT",
+      "year": 3,
+      "skills": ["DSA", "Java"],
+      "availability": "Evenings"
+    },
+    {
+      "id": "S003",
+      "name": "Meera",
+      "branch": "Data Science",
+      "year": 3,
+      "skills": ["Python", "Computer Vision"],
+      "availability": "Weekends"
+    },
+    {
+      "id": "S004",
+      "name": "Arjun",
+      "branch": "ECE",
+      "year": 3,
+      "skills": ["Arduino", "IoT"],
+      "availability": "Evenings"
+    },
+    {
+      "id": "S005",
+      "name": "Priya",
+      "branch": "Data Science",
+      "year": 3,
+      "skills": ["SQL", "Power BI"],
+      "availability": "Weekends"
+    },
+    {
+      "id": "S006",
+      "name": "Karan",
+      "branch": "CSE",
+      "year": 3,
+      "skills": ["Python", "Web Development"],
+      "availability": "Evenings"
+    },
+    {
+      "id": "S007",
+      "name": "Sneha",
+      "branch": "IT",
+      "year": 3,
+      "skills": ["DBMS", "SQL"],
+      "availability": "Weekends"
+    },
+    {
+      "id": "S008",
+      "name": "Rohan",
+      "branch": "ECE",
+      "year": 3,
+      "skills": ["Embedded", "Arduino"],
+      "availability": "Evenings"
+    }
+  ]
