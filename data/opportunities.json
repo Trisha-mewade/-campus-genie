@@ -1,0 +1,47 @@
+[
+    {
+      "id": "O001",
+      "title": "AI Innovation Hackathon",
+      "type": "Hackathon",
+      "description": "Build a practical AI-based solution with a student team.",
+      "required_skills": ["Python", "Machine Learning"],
+      "date": "15 Dec",
+      "status": "Open"
+    },
+    {
+      "id": "O002",
+      "title": "Smart Campus Challenge",
+      "type": "Competition",
+      "description": "Create a solution that improves campus life.",
+      "required_skills": ["IoT", "Python"],
+      "date": "20 Dec",
+      "status": "Open"
+    },
+    {
+      "id": "O003",
+      "title": "Data Analytics Contest",
+      "type": "Competition",
+      "description": "Explore a dataset and present useful findings.",
+      "required_skills": ["SQL", "Power BI"],
+      "date": "12 Dec",
+      "status": "Open"
+    },
+    {
+      "id": "O004",
+      "title": "Computer Vision Mini Project",
+      "type": "Project",
+      "description": "Build an image classification project with a small team.",
+      "required_skills": ["Python", "Computer Vision"],
+      "date": "18 Dec",
+      "status": "Open"
+    },
+    {
+      "id": "O005",
+      "title": "Web Innovation Workshop",
+      "type": "Workshop",
+      "description": "Learn how to plan and build a basic web application.",
+      "required_skills": ["HTML", "CSS", "JavaScript"],
+      "date": "22 Dec",
+      "status": "Open"
+    }
+  ]

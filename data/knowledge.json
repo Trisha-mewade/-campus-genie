@@ -1,0 +1,23 @@
+[
+    {
+      "id": "Q001",
+      "question": "How do I train a basic CNN for image classification?",
+      "topic": "Computer Vision",
+      "student_id": "S003",
+      "answer": "Start with a small labelled dataset, build convolution and pooling layers, then train and evaluate."
+    },
+    {
+      "id": "Q002",
+      "question": "How can I connect Python to MySQL?",
+      "topic": "Python SQL",
+      "student_id": "S005",
+      "answer": "Install a MySQL connector, create a connection, then run parameterized queries."
+    },
+    {
+      "id": "Q003",
+      "question": "What is a good way to prepare for DSA?",
+      "topic": "DSA",
+      "student_id": "S002",
+      "answer": "Practice arrays, strings, searching, sorting and linked lists consistently."
+    }
+  ]

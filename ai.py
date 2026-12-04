@@ -1,3 +1,6 @@
+import re
+
+
 def understand_need(user_text):
 
     text = user_text.lower()
@@ -47,22 +50,38 @@ def understand_need(user_text):
 
             if need["route"] == "general":
                 need["route"] = "student"
+
             break
 
     # 3. Identify duration
-    durations = [
-        "days",
-        "day",
-        "weeks",
-        "week",
-        "months",
-        "month"
-    ]
+    number_words = {
+        "one": 1,
+        "two": 2,
+        "three": 3,
+        "four": 4,
+        "five": 5,
+        "six": 6,
+        "seven": 7,
+        "eight": 8,
+        "nine": 9,
+        "ten": 10
+    }
 
-    for duration in durations:
-        if duration in text:
-            need["duration"] = duration
-            break
+    duration_pattern = (
+        r"\b(\d+|one|two|three|four|five|six|seven|eight|nine|ten)"
+        r"\s*(days?|weeks?|months?)\b"
+    )
+
+    match = re.search(duration_pattern, text)
+
+    if match:
+        number = match.group(1)
+        unit = match.group(2)
+
+        if number in number_words:
+            number = number_words[number]
+
+        need["duration"] = f"{number} {unit}"
 
     # 4. Identify purpose
     if any(word in text for word in [
