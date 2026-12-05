@@ -1,0 +1,23 @@
+[
+    {
+      "id": "G001",
+      "name": "Python Practice Circle",
+      "subject": "Python",
+      "level": "Beginner",
+      "goal": "Practice Python basics and solve problems",
+      "availability": "Weekends",
+      "members": ["S001", "S005"],
+      "max_members": 5
+    },
+    {
+      "id": "G002",
+      "name": "Computer Vision Study Group",
+      "subject": "Computer Vision",
+      "level": "Intermediate",
+      "goal": "Learn CNNs and build an image classifier",
+      "availability": "Evenings",
+      "members": ["S003"],
+      "max_members": 4
+    }
+  ]
+  

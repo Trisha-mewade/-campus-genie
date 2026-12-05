@@ -1,0 +1,56 @@
+[
+    {
+      "id": "R001",
+      "name": "Arduino Uno Kit",
+      "category": "Electronics",
+      "description": "Arduino board with USB cable and basic components",
+      "owner_id": "S004",
+      "exchange_type": "Lend",
+      "status": "Available"
+    },
+    {
+      "id": "R002",
+      "name": "Python Programming Book",
+      "category": "Books",
+      "description": "Beginner Python reference book",
+      "owner_id": "S002",
+      "exchange_type": "Lend",
+      "status": "Available"
+    },
+    {
+      "id": "R003",
+      "name": "Scientific Calculator",
+      "category": "Study Tools",
+      "description": "Scientific calculator for semester work",
+      "owner_id": "S003",
+      "exchange_type": "Borrow",
+      "status": "Available"
+    },
+    {
+      "id": "R004",
+      "name": "Raspberry Pi Kit",
+      "category": "Electronics",
+      "description": "Raspberry Pi board and power adapter",
+      "owner_id": "S008",
+      "exchange_type": "Lend",
+      "status": "Available"
+    },
+    {
+      "id": "R005",
+      "name": "DBMS Textbook",
+      "category": "Books",
+      "description": "Database management systems textbook",
+      "owner_id": "S007",
+      "exchange_type": "Pass On",
+      "status": "Available"
+    },
+    {
+      "id": "R006",
+      "name": "Jumper Wire Kit",
+      "category": "Electronics",
+      "description": "Pack of jumper wires for breadboard projects",
+      "owner_id": "S004",
+      "exchange_type": "Lend",
+      "status": "Available"
+    }
+  ]
